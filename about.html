@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title> About Us </title> <!-- this is what the tab is named-->
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+
+            background-image: radial-gradient(circle at center, rgba(0, 0, 0, 0) 20%, rgba(0, 0, 0, 0.95) 100%),
+                url("grey-concrete-wall.jpg");
+            background-size: cover;
+            background-position: center;
+
+            position: relative;
+            padding-bottom: 80px;
+            padding-top: 25px;
+        }
+
+        h1 {
+            text-align: center;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        }
+
+        h2 {
+            text-align: center;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        }
+        .team {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 50px;
+        }
+        .member-photo {
+            width: 250px;
+            text-align: center;
+            background-color: white;
+            padding: 15px 15px 40px 15px;
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+
+        }
+        .member-photo:nth-child(even) { transform: rotate(3deg); }
+        .member-photo:nth-child(odd) { transform: rotate(-2deg); }
+        .member-photo img {
+            width: 100%; /* image to fit the card width */
+            height: 250px;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+        .member-photo h3 {
+            margin: 10px 0 5px 0;
+            color: black;
+            font-family: Impact, sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .member-photo p {
+            margin: 0;
+            color: #555;
+            font-size: 16px;
+            font-family: 'Courier New', monospace;
+        }
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin: 20px;
+            text-align: center;
+            font-family: 'Courier New', Courier, monospace;
+            max-width: 1000px;  
+            margin: 20px auto;
+        }
+        .home-btn {
+            position: absolute;
+            top: 25px;
+            right: 160px;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 15px;
+            letter-spacing: 1px;
+        }
+        .film-btn {
+            position: absolute;
+            top: 25px;
+            right: 60px;
+
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 15px;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1> About Us </h1>
+    <a href="index.html" class="home-btn">BOARD </a>
+    <a href="film.html" class="film-btn"> FOOTAGE </a>
+    <br>
+    <p>
+        These are the victims of the crime. They were all found unconscious at the crime scene with mysterious countdown timer and the word "DUO" on their electronic devices. The police are still investigating the case.
+    </p>
+    <div class="team">
+
+        <div class="member-photo">
+            <img src="gee.JPG" alt="geetika">
+            <h3>Geetika</h3>
+            <p>Actor</p>
+            <p> A computer science freshman  </p>
+        </div>
+
+        <div class="member-photo">
+            <img src="rab.JPG" alt="rabbea">
+            <h3>Rabbea</h3>
+            <p>Actor</p>
+            <p> A computer science freshman  </p>
+        </div>
+
+        <div class="member-photo">
+            <img src="rm.jpeg" alt="ruxuan">
+            <h3>Ruxuan</h3>
+            <p>Camera, director, editor</p>
+            <p> An interactive media freshman  </p>
+        </div>
+
+        <div class="member-photo">
+            <img src="vy.JPG" alt="vy">
+            <h3>Vy</h3>
+            <p>Actor</p>
+            <p> A computer science freshman  </p>
+        </div>
+
+    </div>
+    
+</body>
+
+</html>

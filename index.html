@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title> Index </title> <!-- this is what the tab is named-->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a href="about.html" class="about-btn">ABOUT US </a>
+    <a href="film.html" class="film-btn"> FOOTAGE </a>
+
+    <div class="intro">
+        <h1 class="title"> COURSE REGISTRATION OPENS IN...</h1>
+        <br>
+        <div id="countdown" class="timer-box">
+            <div class="time-segment">
+                <span id="minutes">10</span>
+                <span class="label">Mins</span>
+            </div>
+
+            <span class="colon">:</span>
+
+            <div class="time-segment">
+                <span id="seconds">00</span>
+                <span class="label">Secs</span>
+            </div>
+        </div>
+
+        <p class="scroll-hint">(Scroll down)</p>
+    </div>
+
+    <div class="board">
+        <a href="film.html" class="film-photo">
+            <img src="film.png" alt="Watch The Film">
+        </a>
+
+        <a href="about.html" class="member-photo pos-1">
+            <img src="gee.JPG" alt="geetika">
+        </a>
+
+        <a href="about.html" class="member-photo pos-2">
+            <img src="rab.JPG" alt="Rabbea">
+        </a>
+
+        <a href="about.html" class="member-photo pos-3">
+            <img src="rm.jpeg" alt="Ruxuan">
+        </a>
+
+        <a href="about.html" class="member-photo pos-4">
+            <img src="vy.JPG" alt="vy">
+        </a>
+
+    </div>
+
+
+    <script>
+
+        var countDownDate = new Date().getTime() + (10 * 60 * 1000);
+
+        var x = setInterval(function () {
+
+            // Get today's date and time
+            var now = new Date().getTime();
+
+            var distance = countDownDate - now;
+
+            var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            if (minutes < 10) minutes = "0" + minutes;
+            if (seconds < 10) seconds = "0" + seconds;
+
+            document.getElementById("minutes").innerHTML = minutes;
+            document.getElementById("seconds").innerHTML = seconds;
+
+            // 3. IF THE COUNTDOWN IS FINISHED
+            if (distance < 0) {
+                clearInterval(x);
+                document.getElementById("minutes").innerHTML = "00";
+                document.getElementById("seconds").innerHTML = "00";
+            }
+        }, 1000);
+    </script>
+</body>
+
+</html>

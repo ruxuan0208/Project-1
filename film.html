@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title> Film page </title> <!-- this is what the tab is named-->
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: grey;
+            color: white;
+
+            background-image: radial-gradient(circle at center, rgba(0, 0, 0, 0) 20%, rgba(0, 0, 0, 0.95) 100%),
+                url("grey-concrete-wall.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            position: relative;
+        }
+
+        h1 {
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            text-align: center;
+        }
+
+        h3 {
+            font: bold 24px 'Courier New', Courier, monospace;
+            color: black;
+        }
+
+        p {
+            font-size: 19px;
+            line-height: 1.6;
+            margin: 20px;
+            font: bold 20px 'Courier New', Courier, monospace;
+            color: black;
+        }
+
+        .redacted {
+            background-color: black;
+            color: black;
+            cursor: pointer;
+            padding: 0 5px;
+            transition: all 0.5s ease;
+            user-select: none;
+        }
+
+        .redacted.revealed {
+            background-color: transparent;
+            color: red;
+            font-weight: bold;
+        }
+
+        .old-paper {
+            display: block;
+            margin: 20px auto;
+            width: 700px;
+            border: 5px solid white;
+            border-radius: 10px;
+            box-shadow: 5px 5px 20px #000000;
+        }
+
+        .paper {
+            width: 700px;
+            min-height: 800px;
+            margin: 20px auto;
+
+            background-image: url('old-paper.jpg');
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+
+            padding-top: 80px;
+            padding-left: 70px;
+            padding-right: 70px;
+            padding-bottom: 60px;
+            box-sizing: border-box;
+
+            color: black;
+            font-family: 'Courier New', Courier, monospace;
+            box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .video {
+            width: 100%;
+            margin-bottom: 20px;
+            background: black;
+        }
+
+        .video video {
+            width: 100%;
+            height: auto;
+        }
+
+        .home-btn {
+            position: absolute;
+            top: 15px;
+            right: 140px;
+
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 15px;
+            letter-spacing: 1px;
+        }
+
+        .about-btn {
+            position: absolute;
+            top: 15px;
+            right: 40px;
+
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 15px;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1> Evidence tape #1 </h1>
+    <a href="index.html" class="home-btn"> BOARD </a>
+    <a href="about.html" class="about-btn">ABOUT US </a>
+
+    <div class="paper">
+        <div class="video">
+            <video width="800" controls>
+                <source src="film.mov" type="video/mp4">
+            </video>
+        </div>
+
+        <h3> Case File: 001</h3>
+        <p>
+            This footage was <span class="redacted">recovered</span> from the archives.
+            It depicts the <span class="redacted">gruesome truth</span> behind the incident that took place on
+            the <span class="redacted">noon of January 21st</span>. This footage captured key evidence of
+            <span class="redacted">mysterious countdown</span> and <span class="redacted">the word "DUO"</span>
+            in green. Then events captured in this video are shocking and provide crucial evidence for our ongoing
+            investigation.
+            Viewer discretion is advised.
+        </p>
+    </div>
+    <script>
+        const hide = document.querySelectorAll('.redacted');
+
+        hide.forEach(secret => {
+            secret.addEventListener('click', function () {
+                this.classList.toggle('revealed');
+            });
+        });
+    </script>
+</body>
+
+</html>
